@@ -1,1 +1,14 @@
+Objective :Investigate repeated SSH authentication failures and practice creating a SIEM alert for suspicious login activity.
+Lab Environment:
 
+Windows 10 virtual machine
+
+Ubuntu Linux virtual machine
+
+Splunk Enterprise
+
+Ubuntu SSH service
+
+Ubuntu authentication logs
+
+VirtualBox Host-Only Network
