@@ -1,0 +1,60 @@
+Objective:Investigate repeated SSH authentication failures and practice creating a SIEM alert for suspicious login activity.
+
+
+
+Lab environment and tools:
+Windows 10 virtual machine
+
+Ubuntu Linux virtual machine
+
+Splunk Enterprise
+
+Ubuntu SSH service
+
+Ubuntu authentication logs
+
+VirtualBox Host-Only Network
+
+
+
+Investigation steps:
+Reviewed SSH service status and listening port.
+
+Configured SSH access in the controlled lab.
+
+Generated test SSH authentication failures.
+
+Reviewed Ubuntu authentication logs for failed passwords and invalid users.
+
+Searched the events in Splunk.
+
+Extracted source IP information.
+
+Created an alert search for repeated suspicious SSH events.
+
+Reviewed the alert and documented the investigation.
+
+
+
+Evidence or screenshots
+
+
+
+Findings:
+Identified suspicious SSH authentication activity from the Windows 10 lab system.
+
+Observed source IP 192.168.56.104 in the lab data.
+
+Investigated invalid username activity involving fakeuser.
+
+Splunk showed 14 suspicious events in the search results; repeated log uploads may have caused duplicates, so this was not treated as 14 confirmed unique attempts.
+
+
+
+Conclusion : Repeated SSH authentication failures from one source should be investigated. Event counts must be validated against original logs before determining the true number of attempts.
+
+
+
+Skills demonstrated: Linux authentication logs, SSH, Splunk alerting, source IP analysis, brute-force detection, incident documentation.
+
+
